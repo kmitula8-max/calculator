@@ -105,7 +105,8 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 ```
 
 ## OUTPUT
-![alt text](<../Screenshot (49).png>)
+<img width="1920" height="1080" alt="Screenshot (49)" src="https://github.com/user-attachments/assets/e9353a2d-e759-420d-a120-5b4e76acb2ba" />
+
 
 ## RESULT
 
