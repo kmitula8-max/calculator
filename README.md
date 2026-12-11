@@ -19,10 +19,93 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 
 ## PROGRAM
 
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Calculator</title>
+    <style>
+        .calc {
+            height: 520px;
+            border: 4px solid darkblue;
+            background-color: blanchedalmond;
+            width: 300px;
+            border-radius: 20px;
+            text-align: center;
+            margin: 100px auto;
+            padding: 10px;
+            box-shadow: 0px 5px 20px gray;
+        }
+        .calculator {
+            height: 40px;
+            width: 90%;
+            text-align: right;
+            font-size: 25px;
+            margin-top: 20px;
+            margin-bottom: 15px;
+        }
+        .row {
+            display: flex;
+            justify-content: center;
+        }
+        input[type="button"] {
+            height: 50px;
+            width: 60px;
+            font-size: 20px;
+            margin: 10px;
+            cursor: pointer;
+        }
+        input[value="C"] {
+            background-color: red;
+            color: white;
+        }
+        input[value="="] {
+            background-color: green;
+            color: white;
+        }
+        h1 {
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+    <div class="calc">
+        <h1>Simple Calculator</h1>
+        <input type="text" id="calc" class="calculator">
 
+        <div class="row">
+            <input type="button" value="1" onclick="calc.value+='1'">
+            <input type="button" value="2" onclick="calc.value+='2'">
+            <input type="button" value="3" onclick="calc.value+='3'">
+            <input type="button" value="+" onclick="calc.value+='+'">
+        </div>
+        <div class="row">
+            <input type="button" value="4" onclick="calc.value+='4'">
+            <input type="button" value="5" onclick="calc.value+='5'">
+            <input type="button" value="6" onclick="calc.value+='6'">
+            <input type="button" value="-" onclick="calc.value+='-'">
+        </div>
+        <div class="row">
+            <input type="button" value="7" onclick="calc.value+='7'">
+            <input type="button" value="8" onclick="calc.value+='8'">
+            <input type="button" value="9" onclick="calc.value+='9'">
+            <input type="button" value="*" onclick="calc.value+='*'">
+        </div>
+        <div class="row">
+            <input type="button" value="0" onclick="calc.value+='0'">
+            <input type="button" value="=" onclick="calc.value=eval(calc.value)">
+            <input type="button" value="C" onclick="calc.value=''">
+            <input type="button" value="/" onclick="calc.value+='/'">
+        </div>
+    </div>
+</body>
+</html>
+```
 
 ## OUTPUT
-
+![alt text](<../Screenshot (49).png>)
 
 ## RESULT
 
